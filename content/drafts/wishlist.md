@@ -6,7 +6,6 @@ draft: true
 ---
 
 - Shinto rasp
-- The Blacktongue Thief - Christopher Buehlman
 - The Richest Man in Babylon - George S. Clason
 - [hot air gun dewalt](https://www.sculesiechipamente.ro/pistol-aer-cald-1800w-utilizare-ind-d26411-y/?gQT=1)
 - [file set](https://www.amazon.co.jp/-/en/ENGINEER-TFS-07-Engineer-Precision-Exclusive/dp/B07112YT17?crid=2RXSS0YDXGAEF&s=diy&sprefix=engineer%2Bfile%2Bse%2Cdiy%2C233&sr=1-2&th=1)
